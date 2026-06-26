@@ -1,0 +1,140 @@
+.App {
+  background-color: rgb(151, 171, 155);
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 20vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.maintitle{
+  color: rgb(79, 93, 30);
+  font-family:fantasy;
+  text-align: left;
+}
+
+.upload{
+  color:#389221
+}
+
+.myfooter{
+  background-color: grey;
+
+}
+
+.mycard{
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(140, 40, 40, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.mycard:hover {
+  transform: translateY(-5px);
+  box-shadow:0 10px 20px rgba(0, 0, 0, 0.15);
+  background-color : #c39870a9;
+
+}
+
+
+.images{
+  border-radius: 25px;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+  overflow: hidden;
+}
+
+.images:hover{
+  transform: scale(0.9);
+}
+.images2{
+  border-radius: 16px;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+  overflow: hidden;
+}
+.images2:hover{
+  transform: scale(1.1);
+}
+
+
+.mybutton{
+  background-color: rgb(153, 178, 114) ;
+}
+
+.mycard2:hover{
+  background-color: rgb(153, 178, 149);
+}
+
+
+
+
+.title{
+  text-align: left;
+  font-family: 'Courier New', Courier, monospace;
+  text-size-adjust: calc(10xp + 2vmin);
+  
+  ;
+}
+
+.title3{
+  color: #BA6A4C;
+}
+
+.links{
+  text-align: right;
+}
+
+.heading1{
+  text-decoration: underline;
+  color:#607456
+}
+
+.heading{
+  text-decoration: overline;
+  color: #659287;  
+}
+
+.page{
+  background-color: #e59b6934;
+}
+
+.center{
+  text-align: center;
+}
+
+.underline{
+  text-decoration: underline;
+}
+
